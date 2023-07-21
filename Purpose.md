@@ -1,1 +1,1 @@
-The purpose of the AML-Transactionmonitoring tool is the daily review of incoming payments in the context of private equity capital calls. The expected receipts are to be reconciled with the bank statements and prepared in reports for the senior management. lololo
+The purpose of the AML-Transactionmonitoring tool is the daily review of incoming payments in the context of private equity capital calls. The expected receipts are to be reconciled with the bank statements and prepared in reports for the senior management.
