@@ -1,4 +1,4 @@
-Project's Goals:
+lolololoProject's Goals:
 1. To streamline the process of reviewing daily incoming payments, especially in relation to private equity capital calls.
 2. To automate the reconciliation of expected receipts with bank statements.
 3. To improve efficiency and reduce the risk of human error in financial tracking.
